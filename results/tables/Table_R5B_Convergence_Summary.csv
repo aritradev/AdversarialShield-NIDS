@@ -1,0 +1,7 @@
+Comparison,Paper_Clean_F1,Ext_Final_Clean_F1,Delta_Clean_F1,Ext_Best_Clean_F1,Paper_PGD40_F1,Ext_Final_PGD40_F1,Delta_PGD40_F1,Ext_Best_PGD40_F1,Paper_Time_s,Ext_Time_s
+Clean 1D-CNN: 220k@6ep vs 220k@15ep,0.9927,0.9946,0.0019,0.9946 (ep 15),,,,N/A (Clean Track),17.0,42.4
+Clean 1D-CNN: 220k@6ep vs 500k@15ep,0.9927,0.9962,0.0035,0.9962 (ep 15),,,,N/A (Clean Track),17.0,92.2
+Clean TabTrans: 100k@4ep vs 100k@10ep,0.9899,0.9936,0.0037,0.9936 (ep 10),,,,N/A (Clean Track),12.2,30.9
+Clean TabTrans: 100k@4ep vs 220k@10ep,0.9899,0.9957,0.0058,0.9957 (ep 10),,,,N/A (Clean Track),12.2,51.3
+Robust Madry: 220k@8ep vs 220k@16ep,0.9904,0.9916,0.0012,0.9918 (ep 14),0.9644,0.9692,0.0048,0.9756 (ep 13),274.8,554.9
+Robust TRADES: 220k@8ep vs 220k@16ep,0.9446,0.9393,-0.0053,0.9396 (ep 7),0.9348,0.9323,-0.0025,0.9366 (ep 13),287.1,573.6

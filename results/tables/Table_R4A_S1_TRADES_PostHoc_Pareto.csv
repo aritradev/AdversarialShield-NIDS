@@ -1,0 +1,25 @@
+Benchmark,System,Attack,Full_Clean_F1,Full_Clean_Rec_%,Rob_F1_5Draw_CI,Cond_ASR_%,Eff_Rec_%,FPR_%
+Test_A,S1 + Base 1D-CNN,Non-Adaptive PGD-40,0.9799,98.38,"0.9795 ± 0.0027 [0.9761, 0.9828]",0.00 ± 0.00,98.08 ± 0.76,0.92
+Test_A,S1 + Base 1D-CNN,Transfer-Adaptive PGD-40,0.9799,98.38,"0.9754 ± 0.0036 [0.9709, 0.9798]",1.39 ± 0.40,96.72 ± 1.05,0.92
+Test_A,S1 + Base 1D-CNN,Strong Sparse-L0 (300q),0.9799,98.38,"0.9355 ± 0.0020 [0.9331, 0.9380]",14.11 ± 1.08,84.24 ± 0.68,0.92
+Test_A,S1 + Madry 1D-CNN [Primary],Non-Adaptive PGD-40,0.9777,98.04,"0.9755 ± 0.0028 [0.9721, 0.9789]",0.57 ± 0.30,97.20 ± 0.55,1.01
+Test_A,S1 + Madry 1D-CNN [Primary],Transfer-Adaptive PGD-40,0.9777,98.04,"0.9756 ± 0.0029 [0.9720, 0.9792]",0.53 ± 0.18,97.24 ± 0.59,1.01
+Test_A,S1 + Madry 1D-CNN [Primary],Strong Sparse-L0 (300q),0.9777,98.04,"0.9696 ± 0.0029 [0.9660, 0.9733]",2.54 ± 0.42,95.28 ± 0.76,1.01
+Test_A,S1 + TRADES (beta=6) [Post-Hoc],Non-Adaptive PGD-40,0.9309,86.13,"0.9308 ± 0.0054 [0.9241, 0.9375]",0.00 ± 0.00,85.80 ± 1.37,1.57
+Test_A,S1 + TRADES (beta=6) [Post-Hoc],Transfer-Adaptive PGD-40,0.9309,86.13,"0.9306 ± 0.0055 [0.9238, 0.9375]",0.05 ± 0.10,85.76 ± 1.40,1.57
+Test_A,S1 + TRADES (beta=6) [Post-Hoc],Strong Sparse-L0 (300q),0.9309,86.13,"0.9236 ± 0.0053 [0.9170, 0.9301]",2.52 ± 0.26,83.64 ± 1.40,1.57
+Test_B,S1 + Base 1D-CNN,Non-Adaptive PGD-40,0.8385,61.01,"0.8358 ± 0.0098 [0.8237, 0.8480]",0.00 ± 0.00,60.92 ± 1.64,1.75
+Test_B,S1 + Base 1D-CNN,Transfer-Adaptive PGD-40,0.8385,61.01,"0.7987 ± 0.0092 [0.7872, 0.8101]",13.73 ± 2.40,52.56 ± 2.20,1.75
+Test_B,S1 + Base 1D-CNN,Strong Sparse-L0 (300q),0.8385,61.01,"0.8227 ± 0.0105 [0.8096, 0.8357]",5.00 ± 1.24,57.88 ± 2.04,1.75
+Test_B,S1 + Madry 1D-CNN [Primary],Non-Adaptive PGD-40,0.8325,58.75,"0.8264 ± 0.0138 [0.8092, 0.8436]",1.24 ± 0.84,57.84 ± 2.88,1.45
+Test_B,S1 + Madry 1D-CNN [Primary],Transfer-Adaptive PGD-40,0.8325,58.75,"0.7488 ± 0.0220 [0.7214, 0.7761]",28.80 ± 3.70,41.76 ± 3.98,1.45
+Test_B,S1 + Madry 1D-CNN [Primary],Strong Sparse-L0 (300q),0.8325,58.75,"0.7910 ± 0.0205 [0.7655, 0.8164]",14.45 ± 3.04,50.16 ± 4.07,1.45
+Test_B,S1 + TRADES (beta=6) [Post-Hoc],Non-Adaptive PGD-40,0.9487,93.68,"0.9237 ± 0.0061 [0.9161, 0.9313]",8.05 ± 1.38,86.00 ± 2.08,2.22
+Test_B,S1 + TRADES (beta=6) [Post-Hoc],Transfer-Adaptive PGD-40,0.9487,93.68,"0.7725 ± 0.0107 [0.7592, 0.7858]",48.39 ± 2.48,48.28 ± 2.70,2.22
+Test_B,S1 + TRADES (beta=6) [Post-Hoc],Strong Sparse-L0 (300q),0.9487,93.68,"0.8500 ± 0.0067 [0.8418, 0.8583]",29.56 ± 1.60,65.88 ± 2.02,2.22
+CSE-CIC-IDS2018,S1 + Base 1D-CNN,Non-Adaptive PGD-40,0.601,24.39,"0.5988 ± 0.0080 [0.5890, 0.6087]",0.00 ± 0.00,23.64 ± 0.92,6.37
+CSE-CIC-IDS2018,S1 + Base 1D-CNN,Transfer-Adaptive PGD-40,0.601,24.39,"0.5986 ± 0.0078 [0.5890, 0.6082]",0.17 ± 0.38,23.60 ± 0.93,6.37
+CSE-CIC-IDS2018,S1 + Madry 1D-CNN [Primary],Non-Adaptive PGD-40,0.7139,39.61,"0.7062 ± 0.0064 [0.6982, 0.7142]",1.86 ± 0.94,37.92 ± 1.27,3.35
+CSE-CIC-IDS2018,S1 + Madry 1D-CNN [Primary],Transfer-Adaptive PGD-40,0.7139,39.61,"0.7042 ± 0.0069 [0.6956, 0.7128]",2.78 ± 1.95,37.56 ± 1.31,3.35
+CSE-CIC-IDS2018,S1 + TRADES (beta=6) [Post-Hoc],Non-Adaptive PGD-40,0.7129,48.55,"0.7168 ± 0.0081 [0.7067, 0.7270]",0.00 ± 0.00,48.72 ± 1.24,8.2
+CSE-CIC-IDS2018,S1 + TRADES (beta=6) [Post-Hoc],Transfer-Adaptive PGD-40,0.7129,48.55,"0.7143 ± 0.0078 [0.7046, 0.7240]",1.15 ± 0.53,48.16 ± 1.19,8.2

@@ -1,0 +1,25 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw Datasets (do not commit large benchmark files)
+data/
+*.parquet
+*.pcap
+*WorkingHours*.csv
+
+# Model Checkpoints & Binaries
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

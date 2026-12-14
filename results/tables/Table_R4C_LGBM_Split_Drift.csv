@@ -1,0 +1,6 @@
+Gain_Rank,Feature,Gain_Share_%,Split_Count,KS_TrainB_vs_TestB_Mal,W1_Scaled,TrainB_Mal_Med_IQR,TestB_Mal_Med_IQR,TestB_Ben_Med,TestB_Mal_Outside_TrQ10Q90_%
+1,Bwd Packet Length Std,50.94,262,0.2351,0.1918,"2120.7 [1754.8, 2537.8]","2181.0 [0.0, 3327.8]",0.0,23.01
+2,min_seg_size_forward,12.22,404,0.5468,0.01,"32.0 [20.0, 32.0]","20.0 [20.0, 20.0]",20.0,0.36
+3,Packet Length Variance,10.28,200,0.2962,0.2137,"2623328.2 [1880742.7, 3524819.8]","3208087.8 [0.0, 6523727.7]",1267.5,67.42
+4,Avg Bwd Segment Size,4.35,218,0.4309,0.1903,"1932.5 [1656.4, 1932.5]","1933.5 [0.0, 2321.4]",97.0,39.65
+5,Init_Win_bytes_backward,3.65,1029,0.8526,0.1441,"235.0 [235.0, 235.0]","229.0 [-1.0, 229.0]",-1.0,38.63

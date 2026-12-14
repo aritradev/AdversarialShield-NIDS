@@ -1,0 +1,16 @@
+System,Coupled_Feature,Median_Rel_Drift_%,Mean_Rel_Drift_%,Pct_Flows_Shifted_%
+Baseline 1D-CNN,Flow Bytes/s,80.91,220762.06,100.0
+Baseline 1D-CNN,Bwd Packets/s,5.18,14.42,70.45
+Baseline 1D-CNN,Average Packet Size,31.14,1746.59,100.0
+Baseline 1D-CNN,Packet Length Variance,68.24,3015572.6,100.0
+Baseline 1D-CNN,Flow IAT Std,33.35,12379770.44,99.59
+Full Shield 1D-CNN,Flow Bytes/s,73.98,328006.19,100.0
+Full Shield 1D-CNN,Bwd Packets/s,4.97,16.63,73.12
+Full Shield 1D-CNN,Average Packet Size,34.67,2336.14,99.8
+Full Shield 1D-CNN,Packet Length Variance,68.56,6136260.87,99.8
+Full Shield 1D-CNN,Flow IAT Std,36.65,9300424.04,99.8
+Full Shield LightGBM,Flow Bytes/s,48.06,502485.2,100.0
+Full Shield LightGBM,Bwd Packets/s,2.1,11.84,65.0
+Full Shield LightGBM,Average Packet Size,24.61,7044.09,100.0
+Full Shield LightGBM,Packet Length Variance,43.62,5123079.32,100.0
+Full Shield LightGBM,Flow IAT Std,23.23,13105237.54,98.8

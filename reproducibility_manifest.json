@@ -1,0 +1,199 @@
+{
+  "project": "AdversarialShield",
+  "paper_title": "AdversarialShield: A Domain-Constrained Two-Stage Defense for Adversarially Robust and Cross-Dataset Generalizable Network Intrusion Detection",
+  "author": "Aritra Dev Tirtha (Department of Computer Science and Engineering, International Islamic University Chittagong, Bangladesh)",
+  "environment": {
+    "hardware": "Kaggle Tesla T4 GPU",
+    "pytorch_version": "2.11.0+cu130",
+    "deterministic_cuda": true,
+    "global_seeds": [
+      42,
+      100,
+      2026,
+      777,
+      999
+    ],
+    "primary_seed": 42
+  },
+  "datasets": {
+    "CIC-IDS-2017": {
+      "source": "https://www.kaggle.com/datasets/chethuhn/network-intrusion-dataset",
+      "official_url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+      "raw_rows": 2830743,
+      "clean_rows_after_conflict_aware_hygiene": 2198386,
+      "dropped_inf_nan": 2867,
+      "dropped_label_conflicting_collisions": 82704,
+      "dropped_exact_duplicates": 546786,
+      "pipeline_A_splits": {
+        "Train_A": 1538870,
+        "Val_A": 329758,
+        "Test_A": 329758,
+        "malicious_prevalence": 0.1529
+      },
+      "pipeline_B_splits": {
+        "Train_B": 1187891,
+        "Val_B": 209628,
+        "Test_B_unseen_Thu_Fri": 800867
+      }
+    },
+    "CSE-CIC-IDS2018": {
+      "source": "https://www.kaggle.com/datasets/dhoogla/csecicids2018",
+      "official_url": "https://www.unb.ca/cic/datasets/ids-2018.html",
+      "zero_shot_sample_rows": 1000000,
+      "sampling_protocol": "Equal-allocation stratified (100,000 per capture across 10 Parquet files; 80.17% benign, 19.83% malicious; 25/25 FS_A aligned)"
+    }
+  },
+  "kaggle_notebooks": {
+    "01_main_pipeline_phases0_to_5": "https://www.kaggle.com/code/aritradev/01-main-pipeline-phases0-to-5",
+    "02_adaptive_sparseL0_xai_overhead": "https://www.kaggle.com/code/aritradev/02-adaptive-sparsel0-xai-overhead",
+    "03_audits_5seed_realizability": "https://www.kaggle.com/code/aritradev/03-audits-5seed-realizability"
+  },
+  "locked_feature_subspace_FS_A_25": [
+    "Active Min",
+    "Average Packet Size",
+    "Bwd Header Length",
+    "Bwd IAT Max",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Std",
+    "Bwd Packets/s",
+    "Flow Bytes/s",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Flow IAT Std",
+    "Fwd Header Length",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Fwd IAT Std",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Idle Max",
+    "Init_Win_bytes_backward",
+    "Init_Win_bytes_forward",
+    "Packet Length Variance",
+    "PSH Flag Count",
+    "Total Length of Fwd Packets"
+  ],
+  "revision_audit_artifacts": {
+    "total_files": 29,
+    "files": [
+      {
+        "path": "checkpoints/cell1_results_seed_100.json",
+        "size_kb": 6.11
+      },
+      {
+        "path": "checkpoints/cell1_results_seed_2026.json",
+        "size_kb": 6.08
+      },
+      {
+        "path": "checkpoints/cell1_results_seed_42.json",
+        "size_kb": 5.96
+      },
+      {
+        "path": "checkpoints/cell1_results_seed_777.json",
+        "size_kb": 6.02
+      },
+      {
+        "path": "checkpoints/cell1_results_seed_999.json",
+        "size_kb": 6.0
+      },
+      {
+        "path": "checkpoints/seed_999_pipe_B/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_100_pipe_B/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_777_pipe_A/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_999_pipe_A/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_2026_pipe_B/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_2026_pipe_A/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_777_pipe_B/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "checkpoints/seed_100_pipe_A/meta.json",
+        "size_kb": 0.1
+      },
+      {
+        "path": "plots/Figure_R5_Saturation_Curves.pdf",
+        "size_kb": 26.89
+      },
+      {
+        "path": "plots/Figure_R5_Saturation_Curves.png",
+        "size_kb": 587.52
+      },
+      {
+        "path": "tables/Table_R1_5Seed_Defense_Summary.csv",
+        "size_kb": 1.81
+      },
+      {
+        "path": "tables/Table_R1_5Seed_Paired_Tests.csv",
+        "size_kb": 1.33
+      },
+      {
+        "path": "tables/Table_R1_PerSeed_Raw.csv",
+        "size_kb": 11.55
+      },
+      {
+        "path": "tables/Table_R2_Coupled_Drift_Audit.csv",
+        "size_kb": 0.9
+      },
+      {
+        "path": "tables/Table_R2_Packet_Realizability_Audit.csv",
+        "size_kb": 1.04
+      },
+      {
+        "path": "tables/Table_R3_CrossDataset_Fairness_Summary.csv",
+        "size_kb": 6.1
+      },
+      {
+        "path": "tables/Table_R3_Prevalence_Matched_4to1_AUC.csv",
+        "size_kb": 12.61
+      },
+      {
+        "path": "tables/Table_R3_Raw_5Draws.csv",
+        "size_kb": 58.22
+      },
+      {
+        "path": "tables/Table_R4A_S1_TRADES_PostHoc_Pareto.csv",
+        "size_kb": 3.35
+      },
+      {
+        "path": "tables/Table_R4B_ZeroDay_Wasserstein_Overlap.csv",
+        "size_kb": 0.45
+      },
+      {
+        "path": "tables/Table_R4C_LGBM_Split_Drift.csv",
+        "size_kb": 0.68
+      },
+      {
+        "path": "tables/Table_R5A_FS_Stability.csv",
+        "size_kb": 0.46
+      },
+      {
+        "path": "tables/Table_R5B_Convergence_Saturation_Epochs.csv",
+        "size_kb": 11.76
+      },
+      {
+        "path": "tables/Table_R5B_Convergence_Summary.csv",
+        "size_kb": 0.81
+      }
+    ]
+  }
+}

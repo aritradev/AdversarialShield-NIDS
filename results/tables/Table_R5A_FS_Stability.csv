@@ -1,0 +1,4 @@
+Scale_Regime,MI_N,SHAP_N,Top25_Overlap,Top25_Overlap_%,Top25_Jaccard,Spearman_Rho_40,Spearman_p,Added_vs_FS_A,Dropped_vs_FS_A,Runtime_s
+0.5x (50k MI / 10k SHAP),50000,10000,24/25,96.0,0.9231,0.9803,2.18e-28,FIN Flag Count,PSH Flag Count,11.8
+1.0x (100k MI / 20k SHAP) [Paper],100000,20000,25/25,100.0,1.0,1.0,4.92e-299,None,None,23.4
+2.5x (250k MI / 50k SHAP),250000,50000,23/25,92.0,0.8519,0.953,2.66e-21,"Bwd IAT Std, Min Packet Length","Bwd IAT Max, PSH Flag Count",63.7

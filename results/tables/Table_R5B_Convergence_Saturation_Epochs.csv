@@ -1,0 +1,109 @@
+Track,Architecture,Run_Tag,Train_Flows,T_max,Epoch,Best_Tau,Val_Clean_F1,Val_Clean_Rec_%,Val_Clean_AUC,Val_PGD40_F1,Val_PGD40_Cond_ASR_%,Run_Time_s
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,1,0.7,0.9795,95.97,0.998,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,2,0.85,0.9874,97.92,0.9989,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,3,0.85,0.9877,98.61,0.9991,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,4,0.85,0.9903,98.34,0.9994,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,5,0.7,0.9919,98.77,0.9995,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 6ep) [Paper]",220000,6,6,0.825,0.9927,98.47,0.9995,,,17.0
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,1,0.7,0.9795,95.97,0.998,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,2,0.85,0.9871,97.9,0.9988,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,3,0.85,0.9862,98.87,0.9991,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,4,0.8,0.99,98.24,0.9994,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,5,0.45,0.9916,98.75,0.9995,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,6,0.825,0.9923,98.72,0.9995,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,7,0.7,0.9926,98.83,0.9996,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,8,0.775,0.9936,98.73,0.9996,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,9,0.625,0.9934,98.72,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,10,0.825,0.9935,99.0,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,11,0.85,0.994,98.68,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,12,0.825,0.9941,98.77,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,13,0.85,0.9941,98.57,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,14,0.8,0.9945,98.93,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (220k, 15ep)",220000,15,15,0.75,0.9946,98.98,0.9997,,,42.4
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,1,0.85,0.9897,98.51,0.9994,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,2,0.85,0.9912,98.46,0.9994,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,3,0.85,0.9921,98.28,0.9996,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,4,0.85,0.9933,98.85,0.9997,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,5,0.85,0.994,99.05,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,6,0.675,0.993,98.19,0.9997,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,7,0.85,0.9946,98.96,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,8,0.85,0.9952,99.06,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,9,0.825,0.9952,99.16,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,10,0.75,0.9957,99.12,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,11,0.8,0.9956,99.02,0.9998,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,12,0.825,0.9959,99.24,0.9999,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,13,0.85,0.9961,99.16,0.9999,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,14,0.75,0.9961,99.18,0.9999,,,92.2
+Clean (Phase 2),1D-CNN,"Clean 1D-CNN (500k, 15ep)",500000,15,15,0.8,0.9962,99.2,0.9999,,,92.2
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 4ep) [Paper]",100000,4,1,0.75,0.9744,96.01,0.997,,,12.2
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 4ep) [Paper]",100000,4,2,0.85,0.9877,97.9,0.9989,,,12.2
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 4ep) [Paper]",100000,4,3,0.85,0.9885,98.27,0.9994,,,12.2
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 4ep) [Paper]",100000,4,4,0.825,0.9899,98.33,0.9995,,,12.2
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,1,0.75,0.9744,96.01,0.997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,2,0.85,0.988,97.85,0.999,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,3,0.85,0.9891,98.31,0.9995,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,4,0.8,0.9898,98.56,0.9996,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,5,0.7,0.99,98.77,0.9996,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,6,0.825,0.9923,98.67,0.9997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,7,0.85,0.9929,98.65,0.9997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,8,0.85,0.9934,98.55,0.9997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,9,0.675,0.9931,99.08,0.9997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (100k, 10ep)",100000,10,10,0.85,0.9936,98.66,0.9997,,,30.9
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,1,0.7,0.9854,97.93,0.999,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,2,0.85,0.991,98.16,0.9997,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,3,0.775,0.9916,98.81,0.9997,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,4,0.85,0.9939,98.8,0.9998,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,5,0.85,0.9944,98.97,0.9998,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,6,0.85,0.9948,98.94,0.9998,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,7,0.85,0.9953,99.14,0.9999,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,8,0.85,0.9956,99.09,0.9999,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,9,0.775,0.9955,99.28,0.9999,,,51.3
+Clean (Phase 2),TabTransformer,"Clean TabTrans (220k, 10ep)",220000,10,10,0.85,0.9957,99.16,0.9999,,,51.3
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,1,0.675,0.9722,95.34,0.9967,0.9491,9.42,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,2,0.75,0.979,96.51,0.9978,0.9565,7.79,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,3,0.7,0.9855,97.97,0.9988,0.9674,6.41,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,4,0.75,0.9867,98.08,0.9991,0.9681,6.65,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,5,0.775,0.988,97.34,0.9992,0.9613,8.81,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,6,0.75,0.9899,97.86,0.9994,0.9635,9.49,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,7,0.75,0.9894,98.11,0.9993,0.9701,6.92,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 8ep) [Paper]",220000,8,8,0.75,0.9904,98.08,0.9994,0.9644,9.23,274.8
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,1,0.675,0.9722,95.34,0.9967,0.9491,9.42,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,2,0.725,0.9776,97.92,0.9977,0.9635,4.87,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,3,0.675,0.9838,98.15,0.9988,0.9691,5.38,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,4,0.75,0.986,97.91,0.999,0.9657,7.65,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,5,0.775,0.9884,97.6,0.9993,0.9612,9.77,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,6,0.675,0.9882,98.19,0.9994,0.9664,7.91,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,7,0.8,0.9894,97.79,0.9994,0.9637,8.97,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,8,0.8,0.9904,97.75,0.9995,0.9611,10.03,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,9,0.8,0.9906,97.81,0.9995,0.962,9.74,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,10,0.8,0.9906,97.89,0.9995,0.9596,10.26,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,11,0.8,0.991,98.15,0.9996,0.9611,10.71,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,12,0.775,0.9913,98.25,0.9996,0.9716,7.16,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,13,0.75,0.9913,98.32,0.9996,0.9756,5.63,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,14,0.775,0.9918,98.25,0.9996,0.9684,8.18,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,15,0.75,0.9916,98.38,0.9996,0.9732,6.65,554.9
+Robust (Phase 4),Madry 1D-CNN,"Robust Madry 1D-CNN (220k, 16ep)",220000,16,16,0.775,0.9916,98.27,0.9996,0.9692,7.93,554.9
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,1,0.8,0.931,82.32,0.9665,0.93,1.23,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,2,0.8,0.9312,82.49,0.9668,0.934,0.0,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,3,0.525,0.9389,89.47,0.9657,0.9292,6.7,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,4,0.625,0.9346,82.12,0.9684,0.8775,19.08,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,5,0.525,0.9492,88.12,0.9728,0.9412,5.65,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,6,0.5,0.9462,89.71,0.9741,0.9396,5.32,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,7,0.5,0.9437,88.87,0.9756,0.9351,5.88,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 8ep) [Paper]",220000,8,8,0.5,0.9446,90.35,0.9759,0.9348,5.83,287.1
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,1,0.8,0.931,82.32,0.9665,0.93,1.23,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,2,0.8,0.9298,82.31,0.9654,0.9314,0.93,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,3,0.8,0.9359,82.39,0.9694,0.934,0.0,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,4,0.725,0.9374,82.21,0.9761,0.9334,1.23,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,5,0.8,0.9382,82.08,0.9796,0.8389,30.34,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,6,0.775,0.9369,82.74,0.9842,0.9344,0.92,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,7,0.725,0.9396,82.83,0.9873,0.9344,0.92,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,8,0.775,0.9369,80.44,0.9873,0.9267,2.82,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,9,0.8,0.9365,82.98,0.9826,0.9324,0.62,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,10,0.675,0.9377,80.93,0.9878,0.9365,0.31,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,11,0.75,0.9373,80.59,0.9878,0.9338,1.24,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,12,0.75,0.9381,81.03,0.9869,0.9357,0.31,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,13,0.75,0.9383,81.0,0.9892,0.9366,0.0,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,14,0.6,0.9386,84.24,0.9894,0.9315,3.3,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,15,0.6,0.9392,84.2,0.9902,0.9315,3.3,573.6
+Robust (Phase 4),TRADES 1D-CNN,"Robust TRADES 1D-CNN (220k, 16ep)",220000,16,16,0.6,0.9393,84.14,0.9903,0.9323,3.3,573.6

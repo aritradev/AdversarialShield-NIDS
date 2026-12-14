@@ -1,13 +1,13 @@
 # AdversarialShield: A Domain-Constrained Two-Stage Defense for Adversarially Robust and Cross-Dataset Generalizable Network Intrusion Detection
 
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
-[[https://img.shields.io/badge/Python-3.10%2B-3776AB.svg]](https://www.python.org/)
-[[https://img.shields.io/badge/PyTorch-2.11.0%2Bcu130-EE4C2C.svg]](https://pytorch.org/)
-[[https://img.shields.io/badge/Target-IEEE%20Access-00629B.svg]](https://ieeeaccess.ieee.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.11.0%2Bcu130-EE4C2C.svg)](https://pytorch.org/)
+[![Venue](https://img.shields.io/badge/Target-IEEE%20Access-00629B.svg)](https://ieeeaccess.ieee.org/)
 
 Official implementation, reproducible notebooks, diagnostic audit tables, and reproducibility manifest for **AdversarialShield**, a leak-free, domain-constrained two-stage defense for flow-based Network Intrusion Detection Systems (NIDS) evaluated across **CIC-IDS-2017** (i.i.d. and strict chronological Thursday–Friday zero-day splits) and zero-shot **CSE-CIC-IDS2018** ($N = 1{,}000{,}000$ flows).
 
-[assets/architecture.png]
+![AdversarialShield Architecture](assets/architecture.png)
 
 ---
 
@@ -15,16 +15,16 @@ Official implementation, reproducible notebooks, diagnostic audit tables, and re
 
 - **Conflict-Aware Hygiene & Exact Float64 Projection ($\Pi_{\mathrm{domain}}$):** Removes 82,704 label-conflicting feature collisions and 546,786 exact duplicates from CIC-IDS-2017 (yielding 2,198,386 clean flows), scales heavy-tailed flow attributes via an invertible `SignedLog1pMinMaxScaler`, selects 25 consensus features (`FS_A`), and enforces protocol mutability masks and post-rounding relational invariants ($\mathrm{min} \le \mathrm{mean} \le \mathrm{max}$, $\mathrm{total} \ge \mathrm{max}$) in `float64` via Straight-Through Estimation (STE).
 - **Anti-Confounding 1%-FPR Stage-1 Gate + Hardened Stage-2 Classifiers:** Pairs a 50/50 Benign+Malicious balanced Stage-1 LightGBM adversarial gate (non-circular out-of-sample 1% FPR calibration) with adversarially hardened Stage-2 classifiers (Constrained Madry PGD-10 1D-CNN or Robust LightGBM).
-- **Comprehensive Q1 Reviewer Audits:** Includes 5-seed independent retraining ($\mathcal{S} = \{42, 100, 2026, 777, 999\}$, $df = 4$), problem-space packet-sequence realizability simulation ($\mathrm{MTU} \le 1500\text{ B}$), prevalence-matched 4:1 cross-dataset fairness (AUC/PR-AUC/MCC), zero-day 1-Wasserstein geometry & LightGBM split-drift diagnostics, and feature-selection / epoch saturation audits.
+- **Comprehensive Q1 Reviewer Audits:** Includes 5-seed independent retraining ($\mathcal{S} = \{42, 100, 2026, 777, 999\}$, $df = 4$), problem-space packet-sequence realizability simulation ($\mathrm{MTU} \le 1500	ext{ B}$), prevalence-matched 4:1 cross-dataset fairness (AUC/PR-AUC/MCC), zero-day 1-Wasserstein geometry & LightGBM split-drift diagnostics, and feature-selection / epoch saturation audits.
 
 | Benchmark | Primary Defense | 5-Seed Clean Macro-F1 | 5-Seed Transfer-Adaptive F1 | Strong Sparse $L_0$ (300q) F1 | FPR |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **CIC-IDS-2017 `Test_A`** (i.i.d., $N=329{,}758$) | Full Shield LightGBM | `0.9827 ± 0.0016` | **`0.9827 ± 0.0036`** (`0.08%` Cond. ASR) | `0.9474 ± 0.0145` ($p_{\text{holm}}=0.0005$) | `1.04%` |
-| **CIC-IDS-2017 `Test_A`** (i.i.d., $N=329{,}758$) | Full Shield 1D-CNN | `0.9750 ± 0.0017` | `0.9721 ± 0.0055` (`1.02%` Cond. ASR) | **`0.9659 ± 0.0050`** ($p_{\text{holm}}=0.0098$) | `1.18%` |
+| **CIC-IDS-2017 `Test_A`** (i.i.d., $N=329{,}758$) | Full Shield LightGBM | `0.9827 ± 0.0016` | **`0.9827 ± 0.0036`** (`0.08%` Cond. ASR) | `0.9474 ± 0.0145` ($p_{	ext{holm}}=0.0005$) | `1.04%` |
+| **CIC-IDS-2017 `Test_A`** (i.i.d., $N=329{,}758$) | Full Shield 1D-CNN | `0.9750 ± 0.0017` | `0.9721 ± 0.0055` (`1.02%` Cond. ASR) | **`0.9659 ± 0.0050`** ($p_{	ext{holm}}=0.0098$) | `1.18%` |
 | **CIC-IDS-2017 `Test_B`** (Unseen Thu–Fri, $N=800{,}867$) | Full Shield 1D-CNN | **`0.8365 ± 0.0067`** | **`0.7852 ± 0.0391`** | **`0.8020 ± 0.0190`** | `1.58%` |
-| **CSE-CIC-IDS2018** (Zero-Shot, $N=1{,}000{,}000$) | Full Shield 1D-CNN | **`0.6844 ± 0.0347`** (`0.7142` @ $s_0=42$) | **`0.6829 ± 0.0415`** ($p_{\text{holm}}=0.0047$) | — | `5.84%` |
+| **CSE-CIC-IDS2018** (Zero-Shot, $N=1{,}000{,}000$) | Full Shield 1D-CNN | **`0.6844 ± 0.0347`** (`0.7142` @ $s_0=42$) | **`0.6829 ± 0.0415`** ($p_{	ext{holm}}=0.0047$) | — | `5.84%` |
 
-- **Packet-Sequence Realizability ($\varepsilon \le 0.05$, 80q, $N=500$):** `0.00%` Conditional ASR (Full Shield 1D-CNN) and `1.60%` (Full Shield LightGBM).
+- **Packet-Sequence Realizability ($arepsilon \le 0.05$, 80q, $N=500$):** `0.00%` Conditional ASR (Full Shield 1D-CNN) and `1.60%` (Full Shield LightGBM).
 - **Operational Footprint:** `0.5955 MB` total model memory and `0.00351 ms/flow` batched inference (`284,947 flows/s`; `1.2235 ms/flow` analytical end-to-end estimate including CICFlowMeter extraction and I/O).
 
 ---
@@ -77,7 +77,7 @@ All experiments were executed on a **Kaggle Tesla T4 GPU** (`PyTorch 2.11.0+cu13
 
 ### Option B: Local Execution
 ```bash
-git clone [https://github.com/aritradev/AdversarialShield-NIDS.git](https://github.com/aritradev/AdversarialShield-NIDS.git)
+git clone https://github.com/aritradev/AdversarialShield-NIDS.git
 cd AdversarialShield-NIDS
 pip install -r requirements.txt
 ```
